@@ -13,7 +13,11 @@ class MultiVersion extends PluginBase
     //TODO 1.0.0 to 1.0.4 Protocol
     const OLD_PROTOCOL = [100, 101, 102];
 
-    public function onEnable() : void
+    /**
+     * Summary of onEnable
+     * @return void
+     */
+    public function onEnable()
     {
         $this->getLogger()->info(TextFormat::AQUA."============plugin============");
         $this->getLogger()->info(TextFormat::AQUA."MultiVersion plugin enabled!");

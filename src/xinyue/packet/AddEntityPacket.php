@@ -6,6 +6,9 @@ use pocketmine\network\protocol\DataPacket;
 
 class AddEntityPacket extends DataPacket
 {
+
+    const NETWORK_ID = 0x0e;
+
     public $eid;
     public $type;
     public $x;

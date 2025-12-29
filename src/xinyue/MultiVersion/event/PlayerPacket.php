@@ -8,6 +8,6 @@ use pocketmine\event\player\PlayerJoinEvent;
 class PlayerPacket implements Listener
 {
     public function onJoin(PlayerJoinEvent $event) {
-        $player = $event->getPlayer();
+        //TODO 处理P100至P102玩家进服的事件
     }
 }
