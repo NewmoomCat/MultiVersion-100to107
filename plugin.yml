@@ -1,0 +1,8 @@
+name: MultiVersion
+main: xinyue\MultiVersion\MultiVersion
+version: beta1
+api: 3.0.1 #GenisysPro's API
+authors: [
+  "NewmoonNeko"
+]
+description: A MultiVersion protocol library plugin for GenisysPro-1.0.9
